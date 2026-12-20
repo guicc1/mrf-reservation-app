@@ -1,0 +1,36 @@
+# Composer dependencies
+/vendor/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node dependencies (if added later)
+/node_modules/
+
+# Logs
+*.log
+/logs/
+
+# Temporary files and caches
+/tmp/
+/temp/
+/cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# Runtime-generated payment QR image
+# Keep the sample QR asset; do not commit a real payment QR.
+/admin/partials/setpartial/qr/qrcode.*
+
+# Production database export contains establishment-specific configuration.
+# Add a sanitized schema/sample-data SQL file separately when ready.
+/db/res_db.sql

@@ -1,0 +1,76 @@
+div.about{
+    width: 100%;
+    height: fit-content;
+    margin: 3rem auto;
+    display: flex;
+}
+
+div.about div:not(div.about div div.content){
+    display: block;
+    width: 80%;
+    margin: 1rem auto;
+    padding: 3rem;
+}
+
+div.about div div{
+    border-top: 5px solid #1f1f1f;
+    border-bottom: 3px solid #1f1f1f;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 8px 0 rgb(31, 31, 31, .3);
+}
+
+div.about div div.content span:first-child{
+    display: block;
+    color: #CC3A40;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: .05rem;
+    margin-bottom: 2rem;
+}
+
+div.about div div.content p{
+    margin: 1rem 0;
+    display: block;
+    width: 100%;
+}
+
+div.about div div.content p#titles{
+    color: #CC3A40;
+    font-weight: 600;
+}
+
+div.about div div.content p#titles:last-child{
+    font-size: .9rem;
+}
+
+div.about div div.content p:not(p#titles){
+    font-weight: 500;
+    font-size: .9rem;
+}
+
+div.about div div.content p a{
+    text-decoration: underline;
+    color: #1f1f1f;
+    word-wrap: break-word;
+}
+
+div.about div.rates div.content p:not(div.rates p#titles){
+    text-align: center;
+}
+
+@media screen and (max-width: 800px) {
+    div.about{
+        display: block;
+    }
+
+    div.about div:not(div.about div div.content){
+        display: block;
+        width: 100%;
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+}

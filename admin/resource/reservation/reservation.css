@@ -1,0 +1,704 @@
+.reservation .reserve{
+    width: 100%;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.reservation .res-title{
+    font-size: 1.2rem;
+    padding: 2rem 3rem 0;
+    font-weight: 500;
+    letter-spacing: .1rem;
+}
+
+.reservation .res-title span:last-child{
+    padding: .1rem;
+    background-color: #1f1f1f;
+    display: block;
+    margin-top: 1rem;
+    border-radius: 30px;
+}
+
+.reservation .res-cont{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+}
+
+.reservation .ongoing{
+    width: 100%;
+    height: fit-content;
+    margin: 3rem auto;
+    user-select: none;
+    font-size: .9rem;
+}
+
+.reserve .ongoing .content{
+    width: 80%;
+    height: fit-content;
+    box-shadow: 0 0 3px rgb(31, 31, 31, .5);
+    margin: 1rem auto;
+    border-radius: 10px;
+    border-bottom: #1f1f1f 3px solid;
+}
+
+.reserve .ongoing .content span:first-child:not(.view-btn span){
+    font-size: 1rem;
+    font-weight: 500;
+    padding: .6rem 1rem;
+    display: block;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    text-align: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+}
+
+.reserve .ongoing .content .cont{
+    width: 100%;
+    height: fit-content;
+    padding: 1rem;
+    padding-bottom: .1rem;
+}
+
+.reserve .ongoing .table{
+    width: 100%;
+    /* height: 22rem; */
+    height: fit-content;
+    overflow: auto;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .5);
+    border-radius: 3px;
+}
+
+.reserve .ongoing .table::-webkit-scrollbar{
+    width: .5rem;
+    border-radius: 30px;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .5);
+}
+
+.reserve .ongoing .table::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .5);
+    border-radius: 30px;
+}
+
+.reserve .ongoing .table table{
+    border-spacing: 0;
+    width: 100%;
+    text-align: center;
+    user-select: none;
+}
+
+.reserve .ongoing .table table th{
+    padding: .4rem 1rem;
+    width: 33.33%;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-weight: 500;
+    position: sticky;
+    top: 0;
+    border-spacing: 0;
+}
+
+.reserve .ongoing .table table th:first-child{
+    width: 20%;
+}
+
+.reserve .ongoing .table table td{
+    padding: .4rem;
+}
+
+.reserve .ongoing .table table td:first-child{
+    width: 20%;
+}
+
+.reserve .ongoing .table table tr:nth-child(odd){
+    background-color: rgb(31, 31, 31, .05);
+}
+
+.reserve .ongoing .table table tr:hover{
+    background-color: rgb(204, 58, 64, .2);
+}
+
+.reserve .ongoing .view-btn{
+    height: 100%;
+    margin: 1rem auto;
+    text-align: center;
+}
+
+.reserve .ongoing .view-btn span{
+    position: relative;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-size: .9rem;
+    padding: .5rem 1rem;
+    border-radius: 30px;
+    transition: all .1s ease-in-out;
+}
+
+.reserve .ongoing .view-btn span:hover{
+    letter-spacing: .05rem;
+    box-shadow: 0 1px 4px 0 rgb(31, 31, 31, .5);
+}
+
+.reserve .ongoing .view-btn span:active{
+    letter-spacing: 0rem;
+    font-size: .9rem;
+    box-shadow: none;
+}
+
+.reserve .ongoing .details{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(253, 253, 253, .9);
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    align-content: center;
+    font-size: .9rem;
+    display: none;
+}
+
+.reserve .ongoing .det-cont{
+    position: relative;
+    background-color: #fdfdfd;
+    width: fit-content;
+    height: fit-content;
+    box-shadow: 0 1px 3px rgb(31, 31, 31, .3);
+    border-radius: 5px;
+}
+
+.reserve .ongoing .det-cont .title{
+    padding: .5rem 1rem;
+    width: 100%;
+    color: #fdfdfd;
+    text-align: center;
+    background-color: #1f1f1f;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.reserve .ongoing .det-cont .info{
+    width: 100%;
+    font-size: .9rem;
+}
+
+.reserve .ongoing .det-cont .info span:first-child:not(p span){
+    position: relative;
+    display: block;
+    text-align: right;
+    padding: 1rem 1.5rem;
+    width: 100%;
+    font-weight: 500;
+}
+
+.reserve .ongoing .det-cont .info p span{
+    width: 4.4rem;
+    padding-right: .4rem;
+    text-align: right;
+    display: inline-block;
+    color: #cc3a40;
+}
+
+.reserve .ongoing .det-cont .info p{
+    padding: .3rem 0rem;
+    text-align: left;
+    width: fit-content;
+    margin: 0 6rem 0rem 1rem;
+}
+
+.reserve .ongoing .det-cont .payment{
+    width: calc(100% - 2rem);
+    margin: 1rem;
+    text-align: center;
+    box-shadow: inset 0 0px 3px 0 rgb(31, 31, 31, .3);
+    border-radius: 5px;
+    padding-bottom: .3rem;
+}
+
+.reserve .ongoing .det-cont .payment span:first-child:not(p span){
+    background-color: #cc3a40;
+    color: #fdfdfd;
+    display: block;
+    text-align: center;
+    padding: .3rem;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.reserve .ongoing .det-cont .payment p{
+    text-align: left;
+    width: 100%;
+    margin: .3rem 0;
+}
+
+.reserve .ongoing .det-cont .payment p:last-child{
+    color: #6DA06C;
+    font-weight: 600;
+}
+
+.reserve .ongoing .det-cont .payment p span{
+    display: inline-block;
+    width: 8.5rem;
+    text-align: right;
+    color: #cc3a40;
+    font-weight: normal;
+}
+
+.reserve .ongoing .det-cont .done-btn{
+    text-align: center;
+    padding: 1rem;
+}
+
+.reserve .ongoing .det-cont .done-btn span{
+    background-color: #1f1f1f;
+    padding: .5rem 1rem;
+    border-radius: 30px;
+    color: #fdfdfd;
+}
+
+.reserve .ongoing .det-cont .done-btn span:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .5);
+}
+
+.reserve .ongoing .det-cont .done-btn span:active{
+    letter-spacing: 0rem;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.reservation .res-cont div:not(.left div, .right div, div.vanilla-calendar, div.vanilla-calendar div){
+    /* width: 100%; */
+    align-content: center;
+    padding: 0 1rem;
+    user-select: none;
+    display: block;
+}
+
+.vanilla-calendar.vanilla-calendar_default{
+    width: fit-content;
+    height: fit-content;
+    color: #1f1f1f;
+    background-color: white;
+    box-shadow: 0 0 5px 0 rgb(31, 31, 31, .25);
+    margin: 0 auto;
+    vertical-align: middle;
+}
+
+.vanilla-calendar button{
+    border-radius: 100px;
+}
+
+.vanilla-calendar button:hover{
+    background-color: skyblue;
+}
+
+.vanilla-calendar button, .vanilla-calendar b{
+    margin: .3rem;
+}
+
+.reservation .res-cont div.left{
+    width: 80%;
+}
+
+.reservation .res-cont div.left .modify-btn{
+    text-align: center;
+    margin: 2rem;
+}
+
+.reservation .res-cont div.left .modify-btn span{
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-size: .9rem;
+    padding: .5rem 1rem;
+    border-radius: 30px;
+}
+
+.reservation .res-cont div.left .modify-btn span:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 1px 5px 0 rgb(31, 31, 31, .25);
+}
+
+.reservation .res-cont div.left .modify-btn span:active{
+    letter-spacing: 0;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.reservation .res-cont div.right{
+    height: fit-content;
+    width: 100%;
+}
+
+.reservation .res-cont div.right .date{
+    background-color: #1f1f1f;
+    text-align: center;
+    padding: .5rem 1rem;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.reservation .res-cont div.right .date span{
+    color: #fdfdfd;
+}
+
+.reservation .res-cont div.right .right-cont{
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .3);
+    border-radius: 10px;
+    border-bottom: #1f1f1f 3px solid;
+}
+
+.reservation .res-cont div.right .top{
+    /* background-color: bisque; */
+    display: inline-flex;
+    padding: 1rem;
+    width: 100%;
+    height: 4rem;
+}
+
+.reservation .res-cont div.right .top div{
+    width: 100%;
+    font-size: .9rem;
+}
+
+.reservation .res-cont div.right .top .cont{
+    position: relative;
+    width: 12rem;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+    border-radius: 10px;
+    margin: 0;
+    z-index: 9;
+    background-color: #fdfdfd;
+}
+
+.reservation .res-cont div.right .cont .selected{
+    padding: .3rem 1rem;
+    padding-right: .7rem;
+    z-index: 9;
+    height: fit-content;
+    position: relative;
+}
+
+.reservation .res-cont div.right .cont div:not(.selected, .opt){
+    padding: .3rem 1rem;
+    z-index: 9;
+    background-color: #fdfdfd;
+}
+
+.reservation .res-cont div.right .cont .selected img{
+    width: .9rem;
+    vertical-align: middle;
+    rotate: 90deg;
+    float: right;
+    margin-top: .25rem;
+    filter: invert(90%);
+    transition: all .1s ease-in-out;
+}
+
+.reservation .res-cont div.right .cont .opt{
+    display: none;
+    background-color: #fdfdfd;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.reservation .res-cont div.right .cont .opt div.selected{
+    background-color: rgb(135, 206, 235, .5);
+}
+
+.reservation .res-cont div.right .cont .opt div:last-child span,
+.reservation .res-cont div.right .cont .opt div:last-child{
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.reservation .res-cont div.right .cont .opt div:hover{
+    background-color: rgb(135, 206, 235, .3);
+}
+
+.reservation .res-cont div.right .top .search{
+    width: 100%;
+    text-align: right;
+}
+
+.reservation .res-cont div.right .top .search input#search{
+    vertical-align: middle;
+    border-radius: 30px;
+    background-color: #fdfdfd;
+    border: 0;
+    font-size: .9rem;
+    padding: .3rem 1.7rem .3rem 1rem;
+    background: url(/assets/search.png);
+    background-size: 1.3rem;
+    background-position: right .3rem top .3rem;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 3px 0 inset rgb(31, 31, 31, .8);
+}
+
+.reservation .res-cont div.right div.tables{
+    position: relative;
+    width: 90%;
+    height: 22rem;
+    /* height: fit-content; */
+    overflow: auto;
+    box-shadow: inset 0 0px 3px 0 rgb(31, 31, 31, .25);
+    border-radius: 5px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding-right: .1rem;
+    margin: 1rem auto;
+    /* background-color: #1f1f1f; */
+}
+
+.reservation .res-cont div.right div.tables::-webkit-scrollbar{
+    background-color: rgb(31, 31, 31, .1);
+    width: .6rem;
+    border-radius: 30px;
+}
+
+.reservation .res-cont div.right div.tables::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .2);
+    border-radius: 30px;
+}
+
+.reservation .res-cont div.right div.tables table{
+    border-spacing: 0;
+    width: 100%;
+    height: fit-content;
+    overflow: auto;
+    border-radius: 10px;
+    /* box-shadow: 0 0 3px inset rgb(31, 31, 31, .5); */
+    font-size: .9rem;
+    text-align: center;
+}
+
+.reservation .res-cont div.right div.tables table tr:nth-child(even){
+    background-color: rgb(31, 31, 31, .05);
+}
+
+.reservation .res-cont div.right div.tables table tr:hover{
+    background-color: rgb(204, 58, 64, .2);
+}
+
+.reservation .res-cont div.right div.tables table th{
+    color: #fdfdfd;
+    background-color: #1f1f1f;
+    padding: .4rem 1rem;
+    font-weight: 500;
+    position: sticky;
+    top: 0;
+    text-wrap: nowrap;
+}
+
+.reservation .res-cont div.right div.tables table td{
+    padding: .4rem 1rem;
+    text-wrap: nowrap;
+}
+
+.reservation .res-cont div.right div.tables table th:first-child{
+    border-top-left-radius: 5px;
+}
+
+.reservation .res-cont div.right div.tables table th:last-child{
+    border-top-right-radius: 5px;
+}
+
+.reservation .res-cont div.right div.right-cont .right-btn{
+    position: relative;
+    /* width: 20%; */
+    height: 100%;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+    text-align: center;
+    margin: 0 .2rem;
+}
+
+.reservation .res-cont div.right div.right-cont .right-btn span{
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    padding: .6rem 1.2rem;
+    font-size: .9rem;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.reservation .res-cont div.right div.right-cont .right-btn span:hover{
+    box-shadow: 0 1px 3px 0 rgb(135, 206, 235, .5);
+}
+
+.reservation .res-cont div.right div.right-cont .right-btn span:active{
+    letter-spacing: 0;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.reservation .res-cont div.right div.right-cont .btns{
+    position: relative;
+    display: flex;
+    width: min-content;
+    float: right;
+}
+
+a#stat-btn{
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: .3rem .5rem;
+    background-color: #1f1f1f;
+    border-radius: 50px;
+    margin: .1rem;
+}
+
+.reservation .res-cont div.right .res-details{
+    position: fixed;
+    background-color: rgb(253, 253, 253, .9);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    align-content: center;
+    font-size: .9rem;
+    z-index: 999;
+    display: none;
+}
+
+.reservation .res-cont div.right .res-details .details-info{
+    width: fit-content;
+    height: fit-content;
+    background-color: #fdfdfd;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .3);
+    border-radius: 10px;
+}
+
+.reservation .res-cont div.right .res-details .title{
+    background-color: #1f1f1f;
+    padding: .4rem 1rem;
+    text-align: center;
+    color: #fdfdfd;
+    letter-spacing: .05rem;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    font-size: .9rem;
+}
+
+.reservation .res-cont div.right .res-details .title span{
+    position: relative;
+    height: 100%;
+    width: fit-content;
+    float: right;
+    font-size: 1rem;
+    vertical-align: middle;
+    top: -.18rem;
+    font-weight: normal;
+}
+
+.reservation .res-cont div.right .res-details .title span:hover{
+    color: #cc3a40;
+    font-weight: 500;
+}
+
+.reservation .res-cont div.right .res-details .info-cont{
+    height: fit-content;
+    padding: 1rem;
+    width: 18rem;
+}
+
+.reservation .res-cont div.right .res-details .info-cont p:first-child{
+    text-align: right;
+    padding-bottom: 1rem;
+    font-size: .8rem;
+}
+
+.reservation .res-cont div.right .res-details .info-cont p:first-child span{
+    color: #cc3a40;
+}
+
+.reservation .res-cont div.right .res-details .info-cont p:not(.info-cont p:first-child){
+    position: relative;
+    width: 100%;
+    left: 0;
+    font-size: .8rem;
+    justify-content: baseline;
+}
+
+.reservation .res-cont div.right .res-details .info-cont p:not(.info-cont p:first-child) span{
+    margin: 0 .2rem;
+    text-align: right;
+    color: #cc3a40;
+}
+
+.reservation .res-cont div.right .res-details .pay-info{
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    font-size: .8rem;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-title{
+    background-color: #cc3a40;
+    color: #fdfdfd;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: .2rem 0;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-cont{
+    padding: .4rem;
+    padding-bottom: .8rem;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .5);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-cont p{
+    margin: .4rem auto;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-cont p span{
+    color: #cc3a40;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-cont p span.borrow{
+    color: #fdfdfd;
+    background-color: #1f1f1f;
+    padding: .3rem .5rem;
+    border-radius: 30px;
+    font-size: .75rem;
+}
+
+.reservation .res-cont div.right .res-details .pay-info .pay-cont p span.borrow:hover{
+    font-weight: 500;
+    background-color: #6DA06C;
+}
+
+.reservation .res-cont div.right .res-details .action{
+    width: 100%;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.reservation .res-cont div.right .res-details .action span{
+    padding: .4rem 1rem;
+    font-size: .8rem;
+    color: #fdfdfd;
+    background-color: #1f1f1f;
+    border-radius: 30px;
+}
+
+.reservation .res-cont div.right .res-details .action span:hover{
+    font-weight: 500;
+    letter-spacing: .05rem;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .3);
+}
+
+.reserve .res-form{
+    justify-content: center;
+    width: fit-content;
+    text-align: center;
+}

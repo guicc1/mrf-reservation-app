@@ -1,0 +1,241 @@
+:root{
+    --quarter: rgb(204, 58, 63, .25);
+    --half: rgb(204, 58, 63, .50);
+    --triquarter: rgb(204, 58, 63, .75);
+    --full: rgb(204, 58, 63, 1);
+    --vacant: #6DA06C;
+
+    --quarter-s: 25%;
+    --half-s: 50%;
+    --triquarter-s: 75%;
+    --full-s: 100%;
+    --vacant-s: 100%;
+
+    --occ-border: 0px 0px 10px 10px;
+
+    --sel-type: .9rem;
+    --sel-cap: 2rem;
+    --sel-time: .85rem;
+
+    --type: .8rem;
+    --cap: 1.5rem;
+    --time: .75rem;
+
+    --normal-h: 9rem;
+    --normal-w: 9rem;
+
+    --sel-h: 10rem;
+    --sel-w: 10rem;
+
+    --color-w: #fdfdfd;
+    --color-b: #1f1f1f;
+
+    --pad-nat: .765rem 0rem;
+}
+
+.slots{
+    position: relative;
+    width: 100%;
+    height: min-content;
+    /* align-content: center; */
+    margin: 0 auto;
+    scroll-behavior: smooth;
+}
+
+.slots .slot-cont{
+    position: relative;
+    width: 100%;
+    height: min-content;
+    justify-content: center;
+    display: flex;
+    margin: 0 auto;
+}
+
+.slots .slot-cont .occ{
+    width: fit-content;
+    height: 100%;
+    border-radius: 10px;
+    margin: 2rem 1rem;
+}
+
+.slots .slot-cont .occ div{
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 5rem;
+}
+
+.slots .slot-cont .occ div#occ-num.occ-num{
+    font-size: 3rem;
+    font-weight: bold;
+    width: 100%;
+}
+
+.slots .slot-cont .occ div#title{
+    font-weight: 450;
+    height: min-content;
+    color: #CC3A40;
+    padding: 1rem;
+}
+
+.slots .slot-cont .occ#onqueue div#title{
+    font-weight: 450;
+    height: min-content;
+    color: #CC3A40;
+    padding: 1rem;
+    border-bottom: #CC3A40 2px solid;
+}
+
+.slots .slot-cont .occ#occupancy{
+    padding: 2rem 0;
+    width: 40%;
+    border-top: #1f1f1f 5px solid;
+    border-bottom: #1f1f1f 3px solid;
+}
+
+.slots .slot-cont .occ#onqueue{
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .25);
+    padding: 1rem;
+    border-top: #1f1f1f 5px solid;
+    border-bottom: #1f1f1f 3px solid;
+}
+
+.slots .slot-cont .occ div#occ-num span#queue{
+    display: flex;
+    text-align: left;
+}
+
+.slots .slot-cont .occ div#occ-num.queue{
+    margin-top: .5rem;
+    position: relative;
+    overflow-y: auto;
+    border-top: 2px solid #CC3A40;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .25);
+    border-radius: 3px;
+    box-sizing: border-box;
+    height: 7rem;
+}
+
+.slots .slot-cont .occ div#occ-num.queue .cont{
+    position: relative;
+    height: min-content;
+    box-sizing: border-box;
+}
+/* 
+.slots .slot-cont .occ div#occ-num.queue span{
+    padding-top: .1rem;
+} */
+
+.slots .slot-cont .occ div#occ-num span#queue p{
+    width: 10rem;
+    padding: 3px 2.5rem;
+    text-align: left;
+    margin: 0 auto;
+}
+
+.slots .slot-cont .occ span#queue.heads{
+    font-size: .8rem;
+    font-weight: 700;
+    display: flex;
+    width: 100%;
+}
+
+.slots .slot-cont .occ span#queue.heads p{
+    text-align: center;
+    padding: 0 4%;
+    width: 100%;
+}
+
+.slots .slot-cont .occ div#occ-num::-webkit-scrollbar{
+    /* background-color: rgb(31,31,31,.25); */
+    width: .5rem;
+    border-radius: 10px;
+    box-shadow: inset 0 0 3px rgb(31, 31, 31, .50);
+}
+
+.slots .slot-cont .occ div#occ-num::-webkit-scrollbar-track{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.slots .slot-cont .occ div#occ-num::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .25);
+    border-radius: 10px;
+}
+
+
+
+@media screen and (max-width: 800px) {
+
+    .slots ~ *{
+        padding: 0;
+    }
+
+    .slots .slot-cont {
+        width: 80%;
+    }
+
+    .slots .slot-cont .occ{
+        margin: 3rem auto;
+    }
+
+    .slots .slot-cont .occ#occupancy{
+        box-shadow: 0 2px 5px 0 rgb(31, 31, 31, .25);
+        padding: 2rem 0;
+        width: 100%;
+    }
+
+    .slots .slot-cont .occ#onqueue{
+        box-shadow: 0 2px 5px 0 rgb(31, 31, 31, .25);
+        padding: 1.5rem 0;
+        width: 100%;
+    }
+
+    .slots .slot-cont .occ#occupancy #occ-num{
+        font-size: 3.2rem;
+    }
+
+    .slots .slot-cont .occ div#occ-num{
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .slots .slot-cont .occ div#title{
+        font-weight: 450;
+        font-size: .8rem;
+        height: min-content;
+        padding: 0;
+        width: 100%;
+    }
+
+    .slots .slot-cont .occ span#queue.heads{
+        margin: .5rem auto;
+        width: 80%;
+    }
+
+    .slots .slot-cont .occ div#occ-num span#queue{
+        text-align: left;
+    }
+
+    .slots .slot-cont .occ div#occ-num span#queue p{
+        width: 100%;
+        text-align: center;
+        padding: 0;
+        margin: 0 auto;
+    }
+    
+    .slots .slot-cont .occ div#occ-num span#queue.heads p{
+        text-align: center;
+        padding: 0;
+    }
+
+    .slots .slot-cont{
+        display: block;
+    }
+
+    .slots .slot-cont .occ{
+        padding: 0rem;
+        width: 100%;
+    }
+}
+

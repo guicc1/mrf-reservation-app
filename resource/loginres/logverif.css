@@ -1,0 +1,300 @@
+* {
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #1f1f1f;
+    /* transition: all 0.5s ease-in-out; */
+    /* animation-delay: 0.5s; */
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding: var(--scroll-padding, 4px);
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #fcfcfb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* layouting */
+
+.log-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.log-divider {
+    position: relative;
+    float: right;
+    align-content: center;
+    vertical-align: middle;
+}
+
+.log-container #register {
+    /* width: 100%; */
+    width: 70%;
+    height: 100%;
+    align-content: center;
+    background-color: #CC3A40;
+    transition: all .5s ease-in-out;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.log-container #login {
+    /* width: 0%; */
+    /* width: 0%; */
+    width: 30%;
+    height: 100%;
+    align-content: center;
+    background-color: #fcfcfb;
+    transition: all .5s ease-in-out;
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* layouting end */
+
+/* verify form layout */
+
+.log-container #login #form-verif {
+    position: relative;
+    width: 80%;
+    /* height: 100%; */
+    align-content: center;
+    /* justify-content: center; */
+    float: right;
+    opacity: 0;
+    transition: all 1.5s ease-in-out;
+    z-index: 2;
+}
+
+.log-container #login #form-verif #form-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 20px;
+    border-style: none;
+}
+
+.log-container #login #form-verif #log-btn {
+    padding: 15px 30px 15px 30px;
+    font-size: 1rem;
+    background-color: #1f1f1fd9;
+    color: #fdfdfd;
+    border-style: hidden;
+    border-radius: 100px;
+    /* opacity: .8; */
+    cursor: pointer;
+    transition: .1s;
+    pointer-events: none;
+    user-select: none;
+}
+
+.log-container #login #form-verif #log-btn:hover {
+    background-color: #1f1f1f;
+    font-weight: 600;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.25);
+}
+
+.log-container #login #form-verif #log-btn:active {
+    font-weight: normal;
+    box-shadow: none;
+    background-color: #1f1f1fd9;
+}
+
+.log-container #login #form-verif #remind {
+    font-style: italic;
+    font-size: .8rem;
+    margin: 50px auto;
+    width: 80%;
+}
+
+.log-container #login #form-verif #caption {
+    /* font-style: italic; */
+    font-size: .8rem;
+    margin: 10px auto;
+}
+
+.log-container #login #form-verif #resend,
+.log-container #login #form-verif #resend a {
+    font-size: .8rem;
+    margin: 50px auto;
+}
+
+.log-container #login #form-verif #resend a:hover {
+    font-weight: 600;
+}
+
+.log-container #login #form-verif .inputs {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 30px auto 36px;
+}
+
+.log-container #login #form-verif .inputs #verif-text {
+    width: 2.5rem;
+    height: 2.8rem;
+    margin: auto .2rem;
+    text-align: center;
+    font-size: 1.3rem;
+    border-radius: .5rem;
+    border: 1px rgb(31, 31, 31, .25) solid;
+    /* cursor: pointer; */
+    color: transparent;
+    background-color: transparent;
+    text-shadow: 0 0 0 #1f1f1f;
+    transition: all .1s ease-in-out;
+    box-shadow: 0 3px 5px 0px rgb(31, 31, 31, .25);
+}
+
+.log-container #login #form-verif .inputs #verif-text:first-child {
+    cursor: pointer;
+}
+
+.log-container #login #form-verif .inputs #verif-text::-webkit-inner-spin-button {
+    display: none;
+}
+
+.log-container #login #form-verif .inputs #verif-text:focus {
+    outline-offset: .07rem;
+    border: 1px rgb(31, 31, 31, .25) solid;
+    outline-color: rgb(31, 31, 31, .50);
+    outline-style: solid;
+    outline-width: 2px;
+}
+
+.log-container #login #form-verif .inputs #verif-text:focus::-moz-selection,
+.log-container #login #form-verif .inputs #verif-text::selection {
+    color: #1f1f1f;
+}
+
+/* verify form layout end */
+
+/* logo layout */
+
+.log-container .logo {
+    position: absolute;
+    right: 0;
+    width: 63.3%;
+    height: 100%;
+    z-index: 1;
+    vertical-align: middle;
+    align-content: center;
+    transition: all .5s ease-in-out;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo img {
+    /* position: relative;
+    right: 0; */
+    width: 55%;
+    filter: drop-shadow(26px 0px 0px #CC3A40) drop-shadow(-26px 0px #fcfcfb);
+    transition: all .5s ease-in-out;
+}
+
+/* logo layout end */
+
+@media screen and (max-width: 800px) {
+    .log-divider {
+        position: relative;
+        float: right;
+        vertical-align: middle;
+        width: 100%;
+        height: 100%;
+    }
+
+    .log-container #register {
+        width: 100%;
+        height: fit-content;
+        align-content: center;
+        background-color: #CC3A40;
+        transition: all .5s ease-in-out;
+    }
+
+    .log-container #login {
+        width: 0%;
+        /* width: 30%; */
+        height: 100%;
+        align-content: center;
+        background-color: #fcfcfb;
+        transition: all .5s ease-in-out;
+        padding: 2rem 0;
+    }
+
+    .log-container #login #form-verif {
+        position: relative;
+        width: 80%;
+        /* height: 100%; */
+        align-content: center;
+        float: none;
+        /* opacity: 0; */
+        transition: all 1.5s ease-in-out;
+        margin: 0 auto;
+        z-index: 2;
+    }
+
+    .log-container #login #form-verif #remind {
+        font-style: italic;
+        font-size: .7rem;
+        margin: 20px auto;
+    }
+
+    .log-container #login #form-verif #caption {
+        /* font-style: italic; */
+        font-size: .7rem;
+        margin: 40px 20px 0px;
+    }
+
+    .log-container #login #form-verif #resend,
+    .log-container #login #form-verif #resend a {
+        /* font-style: italic; */
+        font-size: .7rem;
+        margin: 50px auto;
+    }
+
+    .log-container #login #form-verif #form-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin: 20px;
+        border-style: none;
+    }
+
+    .log-container .logo {
+        position: absolute;
+        height: 15%;
+        width: 100%;
+        margin: 2rem auto;
+        vertical-align: middle;
+        align-content: center;
+        z-index: 1;
+    }
+
+    .logo img {
+        position: relative;
+        float: left;
+        left: 32%;
+        width: 4rem;
+        filter: drop-shadow(8px 0px 0px #fcfcfb) drop-shadow(-8px 0px 0px #CC3A40);
+        transition: all 0.5s ease-in-out;
+    }
+}

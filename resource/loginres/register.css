@@ -1,0 +1,351 @@
+*{
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding: var(--scroll-padding, 4px);
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    /* min-width: 500px; */
+    width: 100%;
+    height: 100%;
+    background-color: #fcfcfb;
+    align-items: center;
+    justify-content: center;
+}
+
+/* layouting */
+
+.log-container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.log-divider{
+    position: relative;
+    float: left;
+    vertical-align: middle;
+}
+
+.log-container #register{
+    width: 30%;
+    /* width: 70%; */
+    height: 100%;
+    /* justify-items: center; */
+    align-content: center;
+    background-color: #CC3A40;
+    transition: all .5s ease-in-out;
+}
+
+.log-container #login{
+    position: relative;
+    width: 70%;
+    /* width: 30%; */
+    height: 100%;
+    align-content: center;
+    background-color: #fcfcfb;
+    transition: all .5s ease-in-out;
+}
+
+/* layouting end */
+
+/* register form layout  */
+
+.log-container #register #form-reg{
+    position: relative;
+    width: 80%;
+    height: 100%;
+    align-content: center;
+    float: left;
+    opacity: 0;
+    transition: all .5s ease-in-out;
+    z-index: 2;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.log-container #register #form-reg #form-title{
+    font-size: 35px;
+    font-weight: 600;
+    margin: 20px;
+    border-style: none;
+    color: #fdfdfd;
+}
+
+.log-container #register #form-reg a{
+    position: relative;
+    color: #fdfdfd;
+}
+
+p{
+    color: #fdfdfd;
+}
+
+.log-container #register #form-reg a:hover{
+    font-weight: 600;
+}
+
+.log-container #register #form-reg #forgot{
+    margin: 25px auto;
+}
+
+.log-container #register #form-reg .reg-text{
+    padding: 4px 20px;
+    width: 20rem;
+    border-radius: 100px;
+    border: 1px #fdfdfd solid;
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #fdfdfd;
+    background-color: #CC3A40;
+    outline-color: #fdfdfd;
+}
+
+.log-container #register #form-reg .reg-text::placeholder{
+    color: #fdfdfd;
+}
+
+.log-container #register #form-reg #reg-btn{
+    padding: 15px 40px;
+    height: 56px;
+    font-size: 1rem;
+    width: 145px;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    border-style: hidden;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.log-container #register #form-reg #reg-btn:hover{
+    font-weight: 600;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.25);
+}
+
+.log-container #register #form-reg #reg-btn:active{
+    font-weight: normal;
+    box-shadow: none;
+    background-color: #1f1f1ff1;
+}
+
+.log-container #register #form-reg #reg-g-btn{
+    padding: 15px 0px 15px 15px;
+    height: min-content;
+    width: 240px;
+    font-size: .9rem;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    border-style: hidden;
+    border-radius: 100px;
+    cursor: pointer;
+    background-image: url(/assets/google.png);
+    background-repeat: no-repeat;
+    background-position: 13px 13px;
+    background-size: 25px;
+}
+
+.log-container #register #form-reg #reg-g-btn:hover{
+    font-weight: 600;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.25);
+    background-size: 27px;
+    background-position: 13px 12px;
+}
+
+.log-container #register #form-reg #reg-g-btn:active{
+    font-weight: normal;
+    box-shadow: none;
+    background-color: #1f1f1ff1;
+    background-position: 13px 12px;
+    background-size: 25px;
+}
+
+.log-container #register #form-reg .reg-text#pass{
+    background-image: url(/assets/eye.png);
+    background-repeat: no-repeat;
+    background-position: right 1rem top .3rem;
+    background-size: 1.3rem;
+    padding-right: 2.6rem;
+}
+
+.log-container #register #form-reg .reg-text#cpass{
+    background-image: url(/assets/eye.png);
+    background-repeat: no-repeat;
+    background-position: right 1rem top .3rem;
+    background-size: 1.3rem;
+    padding-right: 2.6rem;
+}
+
+.log-container #register #form-reg span#see{
+    position: absolute;
+    margin-top: .4rem;
+    margin-left: -2.6rem;
+    width: 2.7rem;
+    height: 2.1rem;
+    border-radius: 100px;
+    display: inline-block;
+}
+
+.log-container #register #form-reg span#see.cpass{
+    pointer-events: none;
+}
+
+.log-container #register #form-reg span#see:hover{
+    cursor: pointer;
+}
+
+#req{
+    position: absolute;
+    margin: auto;
+    top: 1rem;
+    display: none;
+    width: 20rem;
+    padding: 10px;
+    font-size: .8rem;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px 0px rgb(0, 0, 0, 0.25);
+    align-self: center;
+}
+
+/* register form layout end */
+
+/* logo layout */
+
+.log-container .logo{
+    position: absolute;
+    /* left: 0; */
+    width: 63.3%;
+    height: 100%;
+    z-index: 1;
+    vertical-align: middle;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    transition: all .5s ease-in-out;
+}
+
+.logo img{
+    position: relative;
+    width: 55%;
+    right: -5%;
+    filter: drop-shadow(26px 0px 0px #CC3A40) drop-shadow( -26px 0px #fcfcfb);
+    transition: all .5s ease-in-out;
+}
+
+div.eula{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 255, 255, .3);
+    z-index: 99999;
+    overflow: auto;
+    display: none;
+}
+
+span#licens{
+    font-size: .8rem;
+    display: block;
+    padding: .8rem;
+    justify-items: center;
+    user-select: none;
+    color: #fcfcfb;
+}
+
+input#license{
+    vertical-align: middle;
+    transform: scale(.8);
+}
+
+span#licens label{
+    vertical-align: middle;
+}
+
+/* logo layout end */
+
+@media screen and (max-width: 800px) {
+    .log-divider{
+        position: relative;
+        float: left;
+        vertical-align: middle;
+        width: 100%;
+        height: 100%;
+    }
+
+    #req{
+        width: 100%;
+    }
+
+    
+    .log-container #register{
+        width: 0%;
+        height: 100%;
+        align-content: center;
+        background-color: #CC3A40;
+        transition: all .5s ease-in-out;
+        padding: 2rem 0;
+    }
+    
+    .log-container #login{
+        width: 100%;
+        /* width: 30%; */
+        height: 100%;
+        align-content: center;
+        background-color: #fcfcfb;
+        transition: all .5s ease-in-out;
+    }
+
+    .log-container #register #form-reg{
+        position: relative;
+        width: 80%;
+        height: 100%;
+        float: none;
+        margin: 0 auto;
+        transition: all 1.5s ease-in-out;
+        z-index: 2;
+        /* opacity: 0; */
+    }
+
+    #forgot{
+        /* font-size: 1rem; */
+        width: 100%;
+        /* align-self: center; */
+    }
+
+    .log-container #register #form-reg .reg-text{
+        width: 100%;
+    }
+
+    .log-container .logo{
+        /* display: block; */
+        position: absolute;
+        height: 15%;
+        width: 100%;
+        margin: 0.5rem auto;
+        vertical-align: middle;
+        align-content: center;
+        z-index: 1;
+    }
+    
+    .logo img{
+        position: relative;
+        float: left;
+        left: -30%;
+        width: 4rem;
+        filter: drop-shadow(8px 0px 0px #fcfcfb) drop-shadow(-8px 0px 0px #CC3A40);
+        transition: all 0.5s ease-in-out;
+    }
+}

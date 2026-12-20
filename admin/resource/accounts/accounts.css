@@ -1,0 +1,288 @@
+.accounts .account{
+    width: 100%;
+    height: 100%;
+    /* background-color: skyblue; */
+}
+
+.accounts .account-title{
+    font-size: 1.2rem;
+    padding: 2rem 3rem 0;
+    font-weight: 500;
+    letter-spacing: .1rem;
+    /* box-shadow: 0 0 3px inset rgb(31, 31, 31); */
+}
+
+.accounts .account-title span:last-child{
+    padding: .1rem;
+    background-color: #1f1f1f;
+    display: block;
+    margin-top: 1rem;
+    border-radius: 30px;
+}
+
+.account .acc-cont{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.account .acc-cont div.acc-left,
+.account .acc-cont div.acc-right{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.account .acc-cont div.acc-left .acc-form{
+    width: 50%;
+    height: fit-content;
+    margin: 8rem auto;
+    margin-top: 3rem;
+    font-size: .9rem;
+    background-color: white;
+    box-shadow: 0 0px 3px 0 rgb(31, 31, 31, .5);
+    border-radius: 5px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.account .acc-cont div.acc-left .acc-form p:first-child span{
+    color: #fdfdfd;
+    letter-spacing: .05rem;
+}
+
+.account .acc-cont div.acc-left .acc-form p:first-child:not(form p){
+    padding: .4rem 0;
+    text-align: center;
+    background-color: #1f1f1f;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.account .acc-cont div.acc-left .acc-form form{
+    height: fit-content;
+    padding: 1rem;
+    text-align: center;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.account .acc-cont div.acc-left .acc-form form p{
+    margin: .5rem auto;
+}
+
+.account .acc-cont div.acc-left .acc-form form input:not(form p:last-child input){
+    border-radius: 30px;
+    padding: .2rem .6rem;
+    border: 1px solid #1f1f1f;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:nth-child(3) input{
+    width: 8rem;
+    margin-left: 1.3rem;
+    justify-self: baseline;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:nth-child(3) span{
+    font-size: .6rem;
+    margin-left: .3rem;
+    background-color: rgb(31, 31, 31, 1);
+    color: #fdfdfd;
+    padding: .4rem .8rem;
+    border-radius: 30px;
+    user-select: none;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:nth-child(3) span:hover{
+    font-weight: 600;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .5);
+}
+
+.account .acc-cont div.acc-left .acc-form form p:nth-child(3) span:active{
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:last-child{
+    margin: 1.5rem auto;
+    margin-bottom: 0;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:last-child input{
+    padding: .4rem 1rem;
+    color: #fdfdfd;
+    background-color: #1f1f1f;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+}
+
+.account .acc-cont div.acc-left .acc-form form p:last-child input:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .5);
+}
+
+.account .acc-cont div.acc-left .acc-form form p:last-child input:active{
+    letter-spacing: 0rem;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns{
+    display: flex;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 8px;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div{
+    padding: .5rem 1rem;
+    font-size: .8rem;
+    user-select: none;
+    text-align: center;
+    width: 100%;
+    background-color: #1f1f1ff9;
+    border-spacing: 0;
+    border: 1px #fdfdfd solid;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div.add-cust{
+    border-bottom-left-radius: 8px;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div:active{
+    letter-spacing: 0;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div.add-admin{
+    border-bottom-right-radius: 8px;
+}
+
+.account .acc-cont div.acc-left .acc-form .add-btns div span{
+    color: #fdfdfd;
+}
+
+.account .acc-cont div.acc-right .acc-table{
+    width: 90%;
+    height: 65%;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .3);
+    overflow: auto;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    padding-right: .1rem;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.acc-right p#search{
+    text-align: right;
+    padding: .8rem 2.1rem;
+}
+
+.acc-right p#search input{
+    padding: .1rem .5rem;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+
+.account .acc-cont div.acc-right .acc-table::-webkit-scrollbar{
+    width: .4rem;
+}
+
+.account .acc-cont div.acc-right .acc-table::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .3);
+    border-radius: 30px;
+    
+}
+
+.account .acc-cont div.acc-right .acc-table::-webkit-scrollbar-track{
+    margin: .3rem;
+}
+
+.account .acc-cont div.acc-right .acc-table table{
+    border-spacing: 0;
+    font-size: .8rem;
+    width: 100%;
+    text-align: center;
+    user-select: none;
+}
+
+.account .acc-cont div.acc-right .acc-table table th{
+    font-weight: 500;
+    padding: .4rem;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    position: sticky;
+    top: 0;
+}
+
+.account .acc-cont div.acc-right .acc-table table td{
+    padding: .4rem;
+}
+
+.account .acc-cont div.acc-right .acc-table table tr:nth-child(even){
+    background-color: rgb(31, 31, 31, .05);
+}
+
+.account .acc-cont div.acc-right .acc-table table tr:hover{
+    background-color: rgb(204, 58, 64, .2);
+}
+
+.account .acc-cont div.acc-right .acc-table table th:first-child{
+    border-top-left-radius: 5px;
+}
+
+.account .acc-cont div.acc-right .acc-table table th:last-child{
+    border-top-right-radius: 5px;
+}
+
+.account .acc-cont div.acc-right .edit-btn{
+    padding: 0 3.5rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.account .acc-cont div.acc-right .edit-btn div{
+    width: 23%;
+    margin: 0;
+    text-align: center;
+}
+
+.account .acc-cont div.acc-right .edit-btn div:first-child{
+    text-align: right;
+}
+
+.account .acc-cont div.acc-right .edit-btn span{
+    background-color: #1f1f1f;
+    padding: .4rem 1rem;
+    color: #fdfdfd;
+    border-radius: 30px;
+    font-size: .8rem;
+    user-select: none;
+    margin: 0 .4rem;
+}
+
+.account .acc-cont div.acc-right .edit-btn div:last-child span{
+    background-color: #CC3A40;
+}
+
+.account .acc-cont div.acc-right .edit-btn span:hover{
+    font-size: .82rem;
+    font-weight: 500;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+}
+
+.account .acc-cont div.acc-right .edit-btn span:active{
+    font-size: .8rem;
+    font-weight: normal;
+    box-shadow: none;
+}

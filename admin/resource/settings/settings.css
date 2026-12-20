@@ -1,0 +1,335 @@
+.settings .setting{
+    width: 100%;
+    height: 100vh;
+    overflow: auto;
+    /* background-color: skyblue; */
+}
+
+.settings .setting-title{
+    font-size: 1.2rem;
+    padding: 2rem 3rem 0;
+    font-weight: 500;
+    letter-spacing: .1rem;
+    /* box-shadow: 0 0 3px inset rgb(31, 31, 31); */
+}
+
+.settings .setting-title span:last-child{
+    padding: .1rem;
+    background-color: #1f1f1f;
+    display: block;
+    margin-top: 1rem;
+    border-radius: 30px;
+}
+
+.setting .set-facility{
+    width: 80%;
+    height: fit-content;
+    margin: 3rem auto;
+    display: flex;
+}
+
+.setting .set-facility .set-cap{
+    width: fit-content;
+    height: fit-content;
+    font-size: .9rem;
+    box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .5);
+    border-radius: 5px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding-bottom: .3rem;
+    border-bottom: #1f1f1f 3px solid;
+    background-color: white;
+}
+
+.setting .set-facility .set-cap form{
+    padding: 0 3rem;
+}
+
+.setting .set-facility .set-cap form p{
+    margin: 1rem auto;
+    /* display: flex; */
+    text-align: center;
+}
+
+.setting .set-facility .set-cap form p span{
+    display: block;
+    width: 100%;
+    align-content: center;
+}
+
+.setting .set-facility .set-cap form input:not(form input#set){
+    border: 1px solid rgb(31, 31, 31, .7);
+    border-radius: 30px;
+    padding: .1rem .5rem;
+    width: 3rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.setting .set-facility .set-cap form input#set{
+    padding: .3rem 1rem;
+    border-radius: 30px;
+    border: 0;
+    outline: 0;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+}
+
+.setting .set-facility .set-cap form input#set:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+}
+
+.setting .set-facility .set-cap form input#set:active{
+    letter-spacing: 0;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.setting .set-facility .set-cap span:first-child:not(form span){
+    background-color: #1f1f1f;
+    position: relative;
+    display: block;
+    width: 100%;
+    color: #fdfdfd;
+    text-align: center;
+    padding: .4rem;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.setting .set-rate{
+    font-size: .9rem;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+    border-radius: 5px;
+    padding-bottom: 1rem;
+    background-color: white;
+    height: fit-content;
+    align-self: center;
+}
+
+.setting .set-rate .containers{
+    display: flex;
+}
+
+.setting .set-rate span:first-child:not(form span){
+    background-color: #1f1f1f;
+    position: relative;
+    display: block;
+    width: 100%;
+    color: #fdfdfd;
+    text-align: center;
+    padding: .4rem;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.setting .set-rate .bball-rate form{
+    padding: .1rem 5rem;
+    margin: 1rem;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .3) inset;
+    border-radius: 10px;
+    border-top: 3px solid #1f1f1f;
+    border-bottom: 3px solid #1f1f1f;
+}
+
+.setting .set-rate .bball-rate form p:first-child span{
+    color: #CC3A40;
+    font-weight: 500;
+    letter-spacing: .1rem;
+}
+
+.setting .set-rate .bball-rate form p:not(form p:first-child, form p:last-child){
+    margin: 1rem auto;
+    display: flex;
+    text-align: right;
+}
+
+.setting .set-rate .bball-rate form p:first-child{
+    text-align: center;
+    margin: 1rem auto;
+}
+
+.setting .set-rate .bball-rate form p span{
+    display: block;
+    width: 100%;
+    align-content: center;
+    font-size: .8rem;
+}
+
+.setting .set-rate .bball-rate form input:not(form input#confirm){
+    border-radius: 30px;
+    padding: .1rem .3rem;
+    border: 1px #1f1f1f solid;
+    width: 3rem;
+    text-align: center;
+    outline: none;
+}
+
+.setting .set-rate .bball-rate form p:nth-child(5) input:not(form input#confirm){
+    width: 2.1rem;
+}
+
+.setting .set-rate .bball-rate:last-child form p:nth-child(3) input:not(form input#confirm){
+    width: 2.1rem;
+}
+
+.setting .set-rate .bball-rate form p:last-child{
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.setting .set-rate .bball-rate form input#confirm{
+    padding: .4rem 1rem;
+    border-radius: 30px;
+    background-color: #1f1f1f;
+    border: none;
+    color: #fdfdfd;
+}
+
+.setting .set-rate .bball-rate form input#confirm:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+}
+
+.setting .set-rate .bball-rate form input#confirm:active{
+    letter-spacing: 0;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.setting .set-facility .recipient{
+    font-size: .9rem;
+    margin: 5rem auto;
+}
+
+.setting .set-facility .recipient span{
+    text-align: center;
+    display: block;
+    width: 100%;
+    padding: .4rem;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.setting .set-facility .recipient .rec-info{
+    padding: 1rem 2rem;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    box-shadow:  0 0 3px inset rgb(31, 31, 31, .5);
+    border-bottom: #1f1f1f 3px solid;
+    background-color: white;
+}
+
+.setting .set-facility .recipient .rec-info p:not(.rec-info form p:last-child){
+    margin: 1rem auto;
+    width: fit-content;
+}
+
+.setting .set-facility .recipient .rec-info form{
+    font-size: .8rem;
+}
+
+.setting .set-facility .recipient .rec-info form p:not(.rec-info form p:nth-child(3), .rec-info form p:last-child) input{
+    width: 8rem;
+    border-radius: 30px;
+    border: 1px #1f1f1f solid;
+    padding: .1rem .5rem;
+    text-align: right;
+}
+
+.setting .set-facility .recipient .rec-info form p:nth-child(3) input{
+    width: 10rem;
+}
+
+.setting .set-facility .recipient .rec-info form p:last-child{
+    width: 100%;
+    text-align: center;
+    padding: .4rem;
+}
+
+.setting .set-facility .recipient .rec-info form p:last-child input{
+    padding: .4rem 1rem;
+    border: none;
+    outline: none;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    border-radius: 30px;
+}
+
+.setting .set-facility .recipient .rec-info form p:last-child input:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+}
+
+.setting .set-facility .recipient .rec-info form p:last-child input:active{
+    letter-spacing: 0rem;
+    font-weight: normal;
+    box-shadow: none;
+}
+
+.setting .announcement{
+    width: 100%;
+    height: fit-content;
+    padding-bottom: 1rem;
+}
+
+.setting .announcement form{
+    text-align: center;
+    width: 60%;
+    height: fit-content;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .3);
+}
+
+.setting .announcement form p{
+    width: 100%;
+    align-content: center;
+}
+
+.setting .announcement form p:first-child{
+    margin: 1rem auto;
+    text-align: left;
+}
+
+.setting .announcement form p:first-child span{
+    display: block;
+    text-align: left;
+    font-size: .8rem;
+    padding: .4rem;
+    font-weight: 600;
+    letter-spacing: .05rem;
+    border-bottom: 2px #1f1f1f solid;
+}
+
+.setting .announcement form textarea{
+    width: 100%;
+    resize: none;
+    border-radius: 10px;
+    box-shadow: 0 0 3px 0 inset rgb(31, 31, 31, .3);
+    outline: none;
+    padding: 1rem;
+    text-align: justify;
+}
+
+.setting .announcement form input#post{
+    padding: .4rem 1rem;
+    border-radius: 30px;
+    border: none;
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    margin-top: 1.5rem;
+}
+
+.setting .announcement form input#post:hover{
+    letter-spacing: .05rem;
+    font-weight: 500;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .5);
+}

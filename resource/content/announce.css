@@ -1,0 +1,224 @@
+.announce{
+    position: relative;
+    background-color: #fdfdfd;
+    min-width: 100%;
+    height: fit-content;
+    /* box-shadow: 0 0 3px 0px rgb(31, 31, 31, .50); */
+    border-radius: 10px;
+    margin: 2rem auto;
+}
+
+.announce .titles{
+    position: relative;
+    width: 90%;
+    /* box-shadow: 0 0 3px 0px #1f1f1f; */
+    align-content: center;
+    display: inline-flex;
+}
+
+.announce .titles #title{
+    position: relative;
+    height: min-content;
+    align-items: baseline;
+    vertical-align: middle;
+    font-weight: 800;
+    width: 100%;
+    margin: 0;
+    padding: 1.5rem;
+    text-align: justify;
+}
+
+.announce .titles #title img{
+    position: relative;
+    top: -1.5px;
+    width: 1.4rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    background-color: transparent;
+}
+
+.announce .titles p#title.facility{
+    position: relative;
+    text-align: right;
+    float: right;
+    font-weight: normal;
+    rotate: 0deg;
+    transition: all .5s ease-in-out;
+}
+
+/* announcement start */
+
+.announce .announce-cont{
+    text-align: justify;
+    padding: 1rem;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: -1rem;
+    /* box-shadow: 0 0 3px 0px #1f1f1f; */
+}
+
+.announce .announce-cont .content{
+    height: 18rem;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    /* box-shadow: inset 0 0 3px 0 rgb(31, 31, 31, .25); */
+    border-radius: 5px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.announce .announce-cont .content::-webkit-scrollbar{
+    width: 5px;
+    box-shadow: 0 0 5px 0 inset rgb(31, 31, 31, .25);
+    border-radius: 10px;
+}
+
+.announce .announce-cont .content::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .50);
+    border-radius: 30px;
+}
+
+.announce .announce-cont .cont{
+    /* background-color: #1f1f1f; */
+    margin: auto 1rem;
+    padding: 1rem;
+    height: min-content;
+}
+
+.announce .announce-cont p.header{
+    margin: 1rem;
+}
+
+.announce .announce-cont .cont p{
+    text-indent: 3rem;
+}
+
+.other{
+    position: relative;
+    display: flex;
+    min-width: 100%;
+    height: min-content;
+}
+
+.other div{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.other div.rules span{
+    display: block;
+    width: 100%;
+    height: 50%;
+    text-align: center;
+    margin: 1rem auto;
+}
+
+.other div.rules span img{
+    width: 80%;
+    box-shadow: 0 5px 5px 0 rgb(31, 31, 31, .5);
+    border-radius: 10px;
+}
+
+.other .company{
+    height: fit-content;
+    width: 80%;
+    font-size: .9rem;
+    margin: 1.5rem auto;
+    justify-content: center;
+}
+
+.other .company span#container{
+    display: block;
+    width: fit-content;
+    height: fit-content;
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    background-color: #fdfdfd;
+    box-shadow: 0 5px 5px 0 rgb(31, 31, 31, .5);
+    border: 3px #1f1f1f solid;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+.other .company span#container ul{
+    list-style: number;
+    padding: 0 2rem;
+}
+
+.other .company span#container ul li{
+    margin: .3rem auto;
+}
+
+.other .company span#container p:first-child{
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: bold;
+    color: #CC3A40;
+}
+
+.other .company span#container p:not(span#container p:first-child){
+    margin: 1rem 0;
+}
+
+.other .company span#container p span{
+    color: #CC3A40 !important; 
+    font-weight: 500;
+}
+
+.other .company span#container p #loc{
+    color: #1f1f1f;
+    font-weight: 500;
+    transition: all .1s ease-in-out;
+}
+
+.other .company span#container p #loc:hover{
+    font-weight: 600;
+}
+
+.other .company span#container p:last-child{
+    font-weight: 500;
+}
+
+/* announcement end */
+
+@media screen and (max-width: 800px) {
+
+    .announce{
+        width: 100%;
+        font-size: .8rem;
+    }
+
+    .announce .titles{
+        display: block;
+        padding: 0;
+        width: 100%;
+    }
+
+    .announce .titles p#title{
+        padding: 1rem;
+    }
+
+    .announce .titles p#title.facility{
+        text-align: center;
+        font-size: .8rem;
+    }
+
+    .announce .titles p#title.caption{
+        text-align: center;
+        font-size: .8rem;
+    }
+
+    .other{
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .other .company{
+        align-content: baseline;
+        height: fit-content;
+        padding-bottom: 1rem;
+    }
+}

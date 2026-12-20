@@ -1,0 +1,158 @@
+* {
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #1f1f1f;
+    /* transition: all 0.5s ease-in-out; */
+    /* animation-delay: 0.5s; */
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding: var(--scroll-padding, 4px);
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #fcfcfb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* layouting */
+
+div.reset-cont{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+}
+
+div.reset-form{
+    position: relative;
+    text-align: center;
+    width: fit-content;
+    /* align-content: center; */
+    height: 100%;
+    margin: 0 auto;
+}
+
+div.reset-form form{
+    align-content: center;
+}
+
+div.reset-form p#title{
+    position: relative;
+    font-size: 2rem;
+    font-weight: bold;
+    height: 5rem;
+    margin: 1rem 0;
+    cursor: default;
+    align-content: center;
+    /* margin-bottom: 3rem; */
+}
+
+div.reset-form p#reminder{
+    font-style: italic;
+    font-size: .75rem;
+    margin: 1rem 0;
+    user-select: none;
+}
+
+div.reset-form p#confirm{
+    margin: 2rem 0;
+}
+
+div.reset-form p#confirm input#confirm{
+    padding: .5rem 1rem;
+    border-radius: 1.5rem;
+    border: 0;
+    color: #fcfcfb;
+    background-color: #1f1f1f;
+    cursor: pointer;
+    outline: none;
+}
+
+div.reset-form p#confirm input#confirm:hover{
+    font-weight: 500;
+    box-shadow: 0 2px 3px 0 rgb(31, 31, 31, .5);
+}
+
+div.reset-cont span#logo{
+    height: 25%;
+    align-content: center;
+    width: fit-content;
+    display: block;
+    margin: 0rem auto;
+}
+
+div.reset-cont span#logo img{
+    width: 5rem;
+    display: block;
+}
+
+div.reset-form p input#email-user{
+    outline: none;
+    padding: .3rem 1rem;
+    border-radius: 1.5rem;
+    border: #1f1f1f 1px solid;
+    width: 15rem;
+    background-color: transparent;
+}
+
+div.prereset{
+    display: block;
+}
+
+div.reset{
+    display: none;
+}
+
+div.reset input:not(input#confirm){
+    outline: none;
+    padding: .3rem 1rem;
+    border-radius: 1.5rem;
+    border: #1f1f1f 1px solid;
+    width: 15rem;
+    background-color: transparent;
+    margin: .3rem 0;
+}
+
+div.reset span{
+    display: block;
+    margin: 1rem auto;
+    width: fit-content;
+    cursor: pointer;
+    font-size: .9rem;
+    user-select: none;
+}
+
+div.reset span:hover{
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+div.reset span:active{
+    font-weight: normal;
+    text-decoration: none;
+}
+
+div.reset p#pass-rem{
+    font-style: italic;
+    font-size: .75rem;
+    margin: 1rem 0;
+    user-select: none;
+    padding: 0 3rem;
+}
+
+/* end of layouting */
+
+
+@media screen and (max-width: 800px) {
+    
+}

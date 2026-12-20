@@ -1,0 +1,140 @@
+.vacancy{
+    position: relative;
+    background-color: #fdfdfd;
+    height: min-content;
+    min-width: 100%;
+    /* box-shadow: 0 0 3px 0px #1f1f1f; */
+    margin: 2rem auto;
+    padding: 4rem auto;
+}
+
+.vacancy .titles{
+    position: relative;
+    width: 80%;
+    /* box-shadow: 0 0 3px 0px #1f1f1f; */
+    align-content: center;
+    display: inline-flex;
+}
+
+.vacancy .titles #title{
+    position: relative;
+    height: min-content;
+    align-items: baseline;
+    vertical-align: middle;
+    font-weight: 800;
+    width: 80%;
+    margin: 0 auto;
+    padding: 1.5rem;
+    text-align: center;
+    text-align: justify;
+}
+
+.vacancy .titles #title img{
+    position: relative;
+    top: -1.5px;
+    width: 1.4rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.vacancy .titles #title img:hover{
+    width: 1.5rem;
+    left: -1px;
+}
+
+/* info start */
+
+.info{
+    position: absolute;
+    display: none;
+    width: 11rem;
+    background-color: #fcfcfb;
+    box-shadow: 0 0 3px 0 rgb(3,3,3,.25);
+    filter: drop-shadow(0px 0px 0px rgb(3,3,3,.25)) drop-shadow(0 0px 0px rgb(3,3,3,.25));
+    border-radius: 5px;
+    top: -52px;
+    left: -50px;
+    z-index: 999;
+}
+
+.info #info{
+    font-size: .75rem;
+    word-wrap: break-word;
+    margin: 1rem auto;
+}
+
+.info #tail{
+    position: absolute;
+    width: 0; 
+    height: 0; 
+    left: 4.7rem;
+    bottom: -.8rem;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 20px solid #fcfcfb;
+}
+
+/* info end */
+
+/* switch facility */
+
+.vacancy .titles p#title.facility{
+    position: relative;
+    text-align: right;
+    float: right;
+    font-weight: normal;
+    rotate: 0deg;
+    transition: all .5s ease-in-out;
+}
+
+.vacancy .titles p#title.facility img{
+    width: 1.4rem;
+    transition: all .3s ease-in-out;
+}
+
+.vacancy .titles p#title.facility img:active{
+    filter: drop-shadow(0 0 2px rgb(3,3,3,.50));
+    width: 1.4rem;
+}
+
+.vacancy .titles p#title.facility img:hover{
+    width: 1.4rem;
+    left: 0px;
+}
+
+/* switch factility end */
+
+@media screen and (max-width: 800px) {
+    .vacancy .titles{
+        display: block;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .vacancy .titles p#title{
+        padding: 0;
+        height: 3rem;
+        align-content: center;
+        text-align: center;
+        margin: 1rem auto;
+    }
+
+    .vacancy .titles p#title.facility{
+        text-align: left;
+        margin: auto 3.2rem;
+        float: left;
+    }
+
+    .vacancy .titles p#title.caption{
+        text-align: left;
+        margin: auto 3.2rem;
+    }
+
+    .info{
+        /* display: block; */
+        left: -1.4rem;
+        top: -4rem;
+    }
+}

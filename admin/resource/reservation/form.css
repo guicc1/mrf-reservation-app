@@ -1,0 +1,408 @@
+.form{
+    /* display: block; */
+    display: none;
+    margin: 2rem auto;
+}
+
+/* .reservation .res-cont{
+    display: none !important;
+} */
+
+.form .title{
+    color: #cc3a40;
+    width: 50%;
+    text-align: center;
+}
+
+.form .sdate{
+    display: inline-flex;
+    align-content: center;
+}
+
+.form .sdate span{
+    margin: 0 .2rem;
+    vertical-align: middle;
+}
+
+.form .form-cont{
+    margin: 1rem auto;
+    width: 100%;
+}
+
+.form .form-cont .ftitle{
+    color: #cc3a40;
+    font-weight: bold;
+    width: 80%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.form .form-cont table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.form .form-cont table td{
+    padding:.5rem;
+}
+
+.form .fopt .ftype img{
+    width: 1.3rem;
+    vertical-align: middle;
+    transition: all .2s ease-in-out;
+}
+
+input{
+    user-select: none;
+    margin: 0;
+}
+
+input#start{
+    border-radius: 100px;
+    border: 1px solid;
+    padding: 0 .3rem;
+}
+
+.form .form-cont .fcontrols{
+    background-color: #fdfdfd;
+}
+
+.form .form-cont .fcontrols .fcap div:not(.plus, .minus){
+    width: 50%;
+    margin: 0;
+    text-align: right;
+    padding: 0 .3rem;
+}
+
+.form .form-cont .fcontrols td#left{
+    display: flex;
+}
+
+.form .form-cont .fcontrols table tr td:not(td#left){
+    text-align: left;
+}
+
+.form .form-cont .fcontrols .plus{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .3rem;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .minus{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .3rem;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .plus:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .minus:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .minus img{
+    max-width: 50%;
+}
+
+.form .form-cont .fcontrols .plus img{
+    max-width: 50%;
+}
+
+tbody.grp{
+    display: none;
+}
+
+.form .form-cont .fcontrols #capacity{
+    border: 1px solid rgb(31, 31, 31, .50);
+    font-size: 1rem;
+    text-align: center;
+    width: 2rem;
+    height: 1.5rem;
+    margin: 0;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: #1f1f1ff9;
+    caret-color: transparent;
+    outline: none;
+    cursor: default;
+    padding: 0;
+}
+
+.form .form-cont .fcontrols #capacity::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .fdur div:not(input){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+.form .form-cont .fcontrols input#duration{
+    border: 1px solid rgb(31, 31, 31, .50);
+    text-align: center;
+    width: 2.5rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: rgba(31, 31, 31, .80);
+    caret-color: transparent;
+    outline: none;
+    cursor: default;
+    margin: 0 .1rem;
+    font-weight: 600;
+    font-size: .75rem;
+    user-select: none;
+}
+
+.form .form-cont .fcontrols #duration:focus{
+    border: 2px solid rgb(79, 170, 255);
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .50);
+    user-select: none;
+}
+
+.form .form-cont .fcontrols #duration::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .fcustom div:not(.up, .down){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+
+.form .form-cont .fcontrols #custom{
+    border: 1px solid rgb(31, 31, 31, .50);
+    font-size: 1rem;
+    text-align: center;
+    width: 2.2rem;
+    height: 1.5rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: #1f1f1ff9;
+    caret-color: transparent;
+    cursor: default;
+    margin: 0 .1rem;
+    padding: 0;
+}
+
+.form .form-cont .fcontrols .minutes{
+    display: none;
+}
+
+.form .form-cont .fcontrols #custom::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .up{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .down{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .2rem;
+    align-content: center;
+    justify-content: baseline;
+}
+
+.form .form-cont .fcontrols .up:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .down:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .down img{
+    max-width: 50%;
+    vertical-align: middle;
+    rotate: 90deg;
+}
+
+.form .form-cont .fcontrols .up img{
+    max-width: 50%;
+    rotate: -90deg;
+}
+
+.form .form-cont .fcontrols .fball div:not(.off, .toggle){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+.form .form-cont .fcontrols .off{
+    width: 1.4rem;
+    height: 1.4rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .15rem;
+    vertical-align: middle;
+    float: left;
+}
+
+.form .form-cont .fcontrols .toggle{
+    background-color: #cc3a40;
+    width: 3.3rem;
+    padding: .15rem 0;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+    box-shadow: inset 0 0 3px rgb(31, 31, 31);
+    cursor: pointer;
+    user-select: none;
+    margin: 0;
+}
+
+.form .form-cont .fcontrols .off.toggled{
+    float: right;
+}
+
+.form .form-cont .fcontrols .fees{
+    vertical-align: middle;
+    align-content: center;
+    margin: 0 auto 0 1rem;
+    display: inline;
+}
+
+.form .form-cont .fcontrols .fees .content{
+    vertical-align: middle;
+    align-items: center;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.form .form-cont .fcontrols .fees #fee{
+    font-size: .9rem;
+}
+
+.form .form-cont .fcontrols .fees #total{
+    padding: 1rem 0;
+}
+
+.form .form-cont .fcontrols .payment{
+    vertical-align: middle;
+    align-content: center;
+    margin: 0 1rem 0 auto;
+    display: inline;
+}
+
+.form .form-cont .fcontrols .payment .pay{
+    vertical-align: middle;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.form .form-cont .fcontrols .payment .pay img{
+    width: 2.5rem;
+    margin: auto .2rem;
+    vertical-align: middle;
+}
+
+p#tfee, p#vfee{
+    display: none;
+}
+
+
+.form .form-cont .fcontrols .payment .pay a{
+    margin: auto .5rem;
+    font-size: .8rem;
+    color: #cc3a40;
+    vertical-align: middle;
+}
+
+div.fcontrols{
+    display: inline-flex;
+    width: 100%;
+    margin: 1rem auto;
+    text-align: center;
+    padding: 1rem;
+}
+
+.frm-btn{
+    display: inline-flex;
+    align-content: center;
+}
+
+.frm-btn #confirm{
+    background-color: #1f1f1f;
+    padding: .6rem .8rem;
+    margin: auto 1rem;
+    color: #fdfdfd;
+    border-radius: 30px;
+    border: none;
+}
+
+.frm-btn #cancel{
+    background-color: #cc3a40;
+    padding: .6rem .9rem;
+    margin: auto .8rem;
+    color: #fdfdfd;
+    border-radius: 30px;
+    border: none;
+    font-size: .85rem;
+}
+
+.frm-btn #confirm:hover, .frm-btn #cancel:hover{
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 3px 0 rgb(31, 31, 31, .50);
+}
+
+.form-cont table tr:nth-child(2) td span{
+    color: #cc3a40;
+}
+
+.form-cont table tr:nth-child(2) td input{
+    padding: .1rem .8rem;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+}
+
+.form-cont table tr:nth-child(3) td span{
+    color: #cc3a40;
+}
+
+.form-cont table tr:nth-child(3) td input{
+    padding: .1rem .8rem;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+}
+
+.form-cont table tr:first-child td select{
+    border-radius: 100px;
+    width: 10rem;
+    padding: .1rem;
+}

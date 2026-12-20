@@ -1,0 +1,1102 @@
+*{
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding: var(--scroll-padding, 4px);
+    height: auto;
+    width: 100%;
+}
+
+body{
+    background-color: #fcfcfb;
+    height: auto;
+    width: 100%;
+}
+
+.reserve{
+    background-color: #fdfdfd;
+    width: 100%;
+    height: min-content;
+    margin-top: 4.5rem;
+    user-select: none;
+    border-radius: 10px;
+    text-align: center;
+    /* box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25); */
+}
+
+.reserve .options{
+    width: 80%;
+    display: inline-flex;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.reserve .options #heads{
+    padding: 1rem;
+    margin: 0 auto;
+    width: 100%;
+    align-content: center;
+}
+
+.reserve .options #heads.facility{
+    display: flex;
+}
+
+.reserve .options #heads.facility p{
+    margin: 0;
+}
+
+/* dropdown facility */
+
+.dropdown{
+    position: absolute;
+    height: 1.5rem;
+    vertical-align: middle;
+    margin: 0 4.5rem;
+    width: 11rem;
+    border-radius: 10px;
+    font-size: .9rem;
+    cursor: default;
+    height: auto;
+    background-color: white;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .10);
+    align-content: center;
+    transition: all .1s ease-in-out;
+    z-index: 2;
+}
+
+.dropdown:hover{
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+}
+
+.dropdown .selected{
+    display: block;
+    width: 100%;
+}
+
+.dropdown .links{
+    display: none;
+    top: -3px;
+    transition: all .1s ease-in-out;
+}
+
+.dropdown .links.select{
+    background-color: skyblue;
+}
+
+.dropdown .links:hover{
+    background-color: skyblue;
+}
+
+.dropdown .links a{
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    display: block;
+    margin: 0;
+    cursor: default;
+}
+
+.dropdown .links:last-child{
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.dropdown.option span.selected, .dropdown.option span.links a{
+    padding: .1rem .8rem;
+}
+
+.dropdown #btn{
+    float: right;
+    width: .75rem;
+    margin: .4rem .5rem auto;
+    cursor: default;
+    transition: all .1s ease-in-out;
+    background-color: transparent;
+}
+
+/* dropdown facility end */
+
+/* type */
+
+.type{
+    text-align: right;
+}
+
+.type p img{
+    vertical-align: middle;
+    width: 1.4rem;
+    margin-bottom: .25rem;
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+    rotate: 0deg;
+}
+
+/* type end */
+
+/* reservation */
+
+.res-cont{
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    margin: 1rem auto;
+}
+
+.res-cont div.left, .res-cont div.right{
+    margin: 0 auto;
+    width: 40%;
+    vertical-align: middle;
+}
+
+
+.res-cont div.left{
+    background-color: #fdfdfd;
+    height: min-content;
+    border-radius: 15px;
+    margin-right: 0;
+}
+
+
+.res-cont div.left p#type{
+    width: 100%;
+    text-align: right;
+    padding: .8rem;
+}
+
+.res-cont div.left p#type img{
+    width: 1.3rem;
+    vertical-align: middle;
+}
+
+
+.res-cont div.right{
+    background-color: transparent;
+    height: min-content;
+    border-radius: 15px;
+    width: min-content;
+}
+
+.res-cont div.right .button{
+    margin: 1rem auto;
+    background-color: #1f1f1f;
+    width: fit-content;
+    border-radius: 30px;
+    color: #fdfdfd;
+    font-size: .8rem;
+    opacity: .9;
+    padding: .5rem 1rem;
+}
+
+.res-cont div.right .button:active{
+    font-weight: bold;
+    opacity: 1;
+}
+
+.res-cont div.right .button:hover{
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    opacity: 1;
+}
+
+.vanilla-calendar.vanilla-calendar_default{
+    width: 100%;
+    height: 80%;
+    color: #1f1f1f;
+    background-color: white;
+    box-shadow: 0 0 5px 0 rgb(31, 31, 31, .25);
+    margin: 0 auto;
+    vertical-align: middle;
+}
+
+.vanilla-calendar button{
+    border-radius: 100px;
+}
+
+.vanilla-calendar button, .vanilla-calendar b{
+    margin: .3rem;
+}
+
+/* ongoing */
+
+.res-cont div.left .ongoing{
+    width: 90%;
+    margin: 0 auto;
+    background-color: white;
+    align-content: center;
+    vertical-align: middle;
+    border-radius: 20px;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+    padding-bottom: 1rem;
+}
+
+.res-cont div.left .head{
+    width: 100%;
+    display: flex;
+    text-align: center;
+    vertical-align: middle;
+    align-content: center;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.res-cont div.left .head p#on-title{
+    text-align: center;
+    align-content: center;
+    vertical-align: middle;
+    padding: .5rem;
+    width: 100%;
+}
+
+.res-cont div.left .head p#on-title img{
+    width: 1rem;
+    opacity: .8;
+    margin: .3rem .5rem;
+    float: right;
+    /* rotate: 180deg; */
+    transition: all .1s ease-in-out;
+}
+
+.res-cont div.left .ongoing .head p#on-title img{
+    rotate: 180deg;
+}
+
+.res-cont div.left .on-data{
+    width: 100%;
+    height: min-content;
+    max-height: 9rem;
+    margin: 0 auto;
+    padding: 0 1rem 1rem;
+    overflow: auto;
+    /* display: none; */
+}
+
+.res-cont div.left .ongoing .on-data{
+    display: block;
+}
+
+.res-cont div.left .ongoing .on-data::-webkit-scrollbar{
+    background-color: transparent;
+    width: 5px;
+}
+
+.res-cont div.left .ongoing .on-data::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .5);
+    border-radius: 10px;
+}
+
+.res-cont div.left .on-data .content{
+    width: 100%;
+    height: min-content;
+    max-height: 6rem;
+    overflow-y: auto;
+    border: 1px #1f1f1f solid;
+    border-radius: 5px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+.res-cont div.left .on-data .content::-webkit-scrollbar{
+    width: 5px;
+    background-color: rgb(31, 31, 31, .10);
+}
+
+.res-cont div.left .on-data .content::-webkit-scrollbar-thumb{
+    background-color: rgb(31, 31, 31, .20);
+    border-radius: 5px;
+}
+
+.res-cont div.left .on-data .content::-webkit-scrollbar-track{
+    margin: 3px;
+}
+
+.res-cont div.left .on-data span{
+    width: 50%;
+    padding: .3rem;
+    text-align: center;
+    float: left;
+    margin: 0 auto;
+    font-size: .9rem;
+    /* background-color: #1f1f1f; */
+}
+
+.res-cont div.left .on-data span.code,
+.res-cont div.left .on-data span.type,
+.res-cont div.left .on-data span.duration {
+    font-size: .8rem;
+    /* border: 2px #CC3A40 solid; */
+    color: #fdfdfd;
+    border-right: 0px;
+    border-left: 0px;
+    font-weight: 600;
+    margin-top: .2rem;
+    background-color: #1f1f1f;
+}
+
+.res-cont div.left .on-data span.code{
+    border-top-left-radius: 5px;
+    /* border-right: 2px #CC3A40 solid; */
+}
+
+.res-cont div.left .on-data span.duration{
+    border-top-right-radius: 5px;
+}
+
+
+.res-cont div.left .on-data .data-cont{
+    float: left;
+    width: 100%;
+    height: min-content;
+}
+
+.res-cont div.left .on-data .data-cont:hover{
+    background-color:  rgb(204, 58, 64, .20);
+}
+
+.res-cont div.left div.on-data table{
+    border-spacing: 0;
+    /* border: 1px solid black; */
+    width: 100%;
+}
+
+.res-cont div.left div.on-data table th{
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-size: .9rem;
+    font-weight: 400;
+    padding: .3rem 0;
+    position: sticky;
+    top: 0;
+}
+
+.res-cont div.left div.on-data table td{
+    font-size: .9rem;
+}
+
+.res-cont div.left div.on-data table th:first-child{
+    border-top-left-radius: 5px;
+}
+
+.res-cont div.left div.on-data table th:last-child{
+    border-top-right-radius: 5px;
+}
+
+/* ongoing end */
+
+/* onqueue */
+
+.res-cont div.left .onqueue{
+    width: 90%;
+    margin: 2rem auto;
+    background-color: white;
+    align-content: center;
+    vertical-align: middle;
+    border-radius: 20px;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+}
+
+.res-cont div.left .onqueue div.on-data table{
+    border-spacing: 0;
+    /* border: 1px solid black; */
+    width: 100%;
+}
+
+.res-cont div.left .onqueue div.on-data table th{
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-size: .9rem;
+    font-weight: 400;
+    padding: .3rem 0;
+    position: sticky;
+    top: 0;
+}
+
+.res-cont div.left .onqueue div.on-data table td{
+    font-size: .9rem;
+}
+
+.res-cont div.left .onqueue div.on-data table th:first-child{
+    border-top-left-radius: 5px;
+}
+
+.res-cont div.left .onqueue div.on-data table th:last-child{
+    border-top-right-radius: 5px;
+}
+
+/* onqueue end */
+
+/* reservations */
+
+.res-cont div.left .reservations{
+    width: 90%;
+    margin: 2rem auto;
+    background-color: white;
+    align-content: center;
+    vertical-align: middle;
+    border-radius: 20px;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+}
+
+.res-cont div.left .reservations div.on-data table{
+    border-spacing: 0;
+    /* border: 1px solid black; */
+    width: 100%;
+}
+
+.res-cont div.left .reservations div.on-data table th{
+    background-color: #1f1f1f;
+    color: #fdfdfd;
+    font-size: .9rem;
+    font-weight: 400;
+    padding: .3rem 0;
+    position: sticky;
+    top: 0;
+}
+
+.res-cont div.left .reservations div.on-data table td{
+    font-size: .9rem;
+}
+
+.res-cont div.left .reservations div.on-data table th:first-child{
+    border-top-left-radius: 5px;
+}
+
+.res-cont div.left .reservations div.on-data table th:last-child{
+    border-top-right-radius: 5px;
+}
+
+/* reservations end */
+
+/* reserve button */
+
+.res-btn{
+    width: 100%;
+
+}
+
+.res-btn .btn{
+    width: min-content;
+    padding: .6rem 1rem .6rem .6rem;
+    background-color: #1f1f1f;
+    vertical-align: middle;
+    display: flex;
+    justify-content: center;
+    color: #fdfdfd;
+    border-radius: 30px;
+    margin: 2rem auto;
+    cursor: pointer;
+    align-content: center;
+    border: none;
+    outline: none;
+}
+
+.res-btn .btn img{
+    width: 1.4rem;
+    vertical-align: middle;
+    margin: auto .3rem;
+}
+
+.res-btn .btn:hover{
+    font-weight: 500;
+    box-shadow: 0 2px 3px 0 rgb(31, 31, 31, .50);
+}
+
+.res-btn .btn:active{
+    font-weight: normal;
+    box-shadow: 0;
+}
+
+.res-btn .btn:hover img{
+    width: 1.45rem;
+}
+
+.res-btn .btn:active img{
+    width: 1.4rem;
+}
+
+/* reserve button end */
+
+/* form */
+
+/* .form {
+    width: 90%;
+} */
+
+.form{
+    /* display: block; */
+    display: none;
+    margin: 2rem auto;
+}
+/* 
+.res-cont{
+    display: none !important;
+} */
+
+.form .title{
+    color: #cc3a40;
+    width: 50%;
+    text-align: center;
+}
+
+.form .sdate{
+    display: inline-flex;
+    align-content: center;
+}
+
+.form .sdate span{
+    margin: 0 .2rem;
+    vertical-align: middle;
+}
+
+.form .form-cont{
+    margin: 1rem auto;
+    width: 100%;
+}
+
+.form .form-cont .ftitle{
+    color: #cc3a40;
+    font-weight: bold;
+    width: 80%;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.form .form-cont table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.form .form-cont table td{
+    padding:.5rem;
+}
+
+.form .fopt .ftype img{
+    width: 1.3rem;
+    vertical-align: middle;
+    transition: all .2s ease-in-out;
+}
+
+input {
+    user-select: none;
+    margin: .1rem 0;
+}
+
+input#start{
+    border-radius: 100px;
+    border: 1px solid;
+    padding: 0 .3rem;
+}
+
+.form .form-cont .fcontrols{
+    background-color: #fdfdfd;
+}
+
+.form .form-cont .fcontrols .fcap div:not(.plus, .minus){
+    width: 50%;
+    margin: 0;
+    text-align: right;
+    padding: 0 .3rem;
+}
+
+.form .form-cont .fcontrols td#left{
+    display: flex;
+}
+
+.form .form-cont .fcontrols table tr td:not(td#left){
+    text-align: left;
+}
+
+.form .form-cont .fcontrols .plus{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .3rem;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .minus{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .3rem;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .plus:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .minus:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .minus img{
+    max-width: 50%;
+}
+
+.form .form-cont .fcontrols .plus img{
+    max-width: 50%;
+}
+
+tbody.grp{
+    display: none;
+}
+
+.form .form-cont .fcontrols #capacity{
+    border: 1px solid rgb(31, 31, 31, .50);
+    font-size: 1rem;
+    text-align: center;
+    width: 2rem;
+    height: 1.5rem;
+    margin: 0;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: #1f1f1ff9;
+    caret-color: transparent;
+    outline: none;
+    cursor: default;
+    padding: 0;
+}
+
+.form .form-cont .fcontrols #capacity::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .fdur div:not(input){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+.form .form-cont .fcontrols input#duration{
+    border: 1px solid rgb(31, 31, 31, .50);
+    text-align: center;
+    width: 2.5rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: rgba(31, 31, 31, .80);
+    caret-color: transparent;
+    outline: none;
+    cursor: default;
+    margin: 0 .1rem;
+    font-weight: 600;
+    font-size: .75rem;
+    user-select: none;
+}
+
+.form .form-cont .fcontrols #duration:focus{
+    border: 2px solid rgb(79, 170, 255);
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .50);
+    user-select: none;
+}
+
+.form .form-cont .fcontrols #duration::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .fcustom div:not(.up, .down){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+
+.form .form-cont .fcontrols #custom{
+    border: 1px solid rgb(31, 31, 31, .50);
+    font-size: 1rem;
+    text-align: center;
+    width: 2.2rem;
+    height: 1.5rem;
+    vertical-align: middle;
+    border-radius: 30px;
+    color: #1f1f1ff9;
+    caret-color: transparent;
+    cursor: default;
+    margin: 0 .1rem;
+    padding: 0;
+}
+
+.form .form-cont .fcontrols .minutes{
+    display: none;
+}
+
+.form .form-cont .fcontrols #custom::-webkit-inner-spin-button{
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.form .form-cont .fcontrols .up{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0;
+    align-content: center;
+}
+
+.form .form-cont .fcontrols .down{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .2rem;
+    align-content: center;
+    justify-content: baseline;
+}
+
+.form .form-cont .fcontrols .up:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .down:hover{
+    background-color: black;
+    box-shadow: 0 1px 3px 0 rgb(31, 31, 31, .50);
+    cursor: pointer;
+}
+
+.form .form-cont .fcontrols .down img{
+    max-width: 50%;
+    vertical-align: middle;
+    rotate: 90deg;
+}
+
+.form .form-cont .fcontrols .up img{
+    max-width: 50%;
+    rotate: -90deg;
+}
+
+.form .form-cont .fcontrols .fball div:not(.off, .toggle){
+    width: 50%;
+    text-align: right;
+    padding: 0 .3rem;
+    margin: 0;
+    margin-right: .2rem;
+}
+
+.form .form-cont .fcontrols .off{
+    width: 1.4rem;
+    height: 1.4rem;
+    background-color: #1f1f1f;
+    border-radius: 100px;
+    margin: 0 .15rem;
+    vertical-align: middle;
+    float: left;
+}
+
+.form .form-cont .fcontrols .toggle{
+    background-color: #cc3a40;
+    width: 3.3rem;
+    padding: .15rem 0;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+    box-shadow: inset 0 0 3px rgb(31, 31, 31);
+    cursor: pointer;
+    user-select: none;
+    margin: 0;
+}
+
+.form .form-cont .fcontrols .off.toggled{
+    float: right;
+}
+
+.form .form-cont .fcontrols .fees{
+    vertical-align: middle;
+    align-content: center;
+    margin: 0 auto 0 1rem;
+    display: inline;
+}
+
+.form .form-cont .fcontrols .fees .content{
+    vertical-align: middle;
+    align-items: center;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.form .form-cont .fcontrols .fees #fee{
+    font-size: .9rem;
+}
+
+.form .form-cont .fcontrols .fees #total{
+    padding: 1rem 0;
+}
+
+.form .form-cont .fcontrols .payment{
+    vertical-align: middle;
+    align-content: center;
+    margin: 0 1rem 0 auto;
+    display: inline;
+}
+
+.form .form-cont .fcontrols .payment .pay{
+    vertical-align: middle;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.form .form-cont .fcontrols .payment .pay img{
+    width: 2.5rem;
+    margin: auto .2rem;
+    vertical-align: middle;
+}
+
+p#tfee, p#vfee{
+    display: none;
+}
+
+
+.form .form-cont .fcontrols .payment .pay a{
+    margin: auto .5rem;
+    font-size: .8rem;
+    color: #cc3a40;
+    vertical-align: middle;
+}
+
+div.fcontrols{
+    display: inline-flex;
+    width: 100%;
+    margin: 1rem auto;
+    text-align: center;
+    padding: 1rem;
+}
+
+.frm-btn{
+    display: inline-flex;
+    align-content: center;
+}
+
+.frm-btn #confirm{
+    background-color: #1f1f1f;
+    padding: .6rem .8rem;
+    margin: auto 1rem;
+    color: #fdfdfd;
+    border-radius: 30px;
+    border: none;
+}
+
+.frm-btn #cancel{
+    background-color: #cc3a40;
+    padding: .6rem .9rem;
+    margin: auto .8rem;
+    color: #fdfdfd;
+    border-radius: 30px;
+    border: none;
+    font-size: .85rem;
+}
+
+.frm-btn #confirm:hover, .frm-btn #cancel:hover{
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 3px 0 rgb(31, 31, 31, .50);
+}
+
+.form-cont table tr:nth-child(2) td span{
+    color: #cc3a40;
+}
+
+.form-cont table tr:nth-child(2) td input{
+    padding: .1rem .8rem;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+}
+
+.form-cont table tr:nth-child(3) td span{
+    color: #cc3a40;
+}
+
+.form-cont table tr:nth-child(3) td input{
+    padding: .1rem .8rem;
+    border-radius: 30px;
+    border: #1f1f1f 1px solid;
+}
+
+.form-cont table tr:first-child td select{
+    border-radius: 100px;
+    width: 10rem;
+    padding: .1rem;
+}
+
+.method{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    margin-top: 6rem;
+    background-color: rgb(31, 31, 31, .6);
+    top: -6rem;
+    z-index: 9999;
+    align-content: center;
+    overflow: hidden;
+    display: none;
+}
+
+.method .method-cont{
+    position: relative;
+    width: 50%;
+    min-width: 300px;
+    height: min-content;
+    background-color: white;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.method .method-cont div.top{
+    padding: .5rem .1rem;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    background-color: #1f1f1f;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.method .method-cont div.top span{
+    display: block;
+    margin: 0 1rem;
+    color: #fdfdfd;
+}
+
+.method .method-cont div.top span#title{
+    font-size: .9rem;
+    width: 100%;
+    text-align: left;
+}
+
+.method .method-cont div.top span#close{
+    position: relative;
+    font-size: .8rem;
+    margin: 0 .3rem;
+    padding: .2rem .55rem;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+.method .method-cont div.top span#close:hover{
+    background-color: #cc3a40;
+    color: #fdfdfd;
+}
+
+.method .method-cont div.middle{
+    padding: 1rem;
+}
+
+.method .method-cont div.bottom div.reminder{
+    padding: .8rem 3rem;
+    text-align: center;
+    display: none;
+}
+
+.method .method-cont div.bottom div.reminder span{
+    font-size: .7rem;
+}
+
+.method .method-cont div.button{
+    position: relative;
+    padding: 1.5rem;
+    color: #fdfdfd;
+    font-size: .8rem;
+}
+
+.method .method-cont div.button span{
+    position: relative;
+    padding: .5rem 1rem;
+    background-color: #1f1f1f;
+    box-shadow: 0 0 3px 0 rgb(31, 31, 31, .25);
+    width: min-content;
+    border-radius: 50px;
+    cursor: pointer;
+    line-height: 0;
+}
+
+div.pay-opt{
+    /* display: inline-block; */
+    width: min-content;
+    height: min-content;
+    text-align: left;
+    border-radius: 5px;
+    box-shadow: 0 0px 3px 0 rgb(31, 31, 31, .5);
+    display: none;
+}
+
+div.pay-opt div{
+    display: inline-flex;
+    align-items: center;
+    margin: .3rem 0;
+    width: 100%;
+    padding: .1rem .3rem;
+    font-size: .8rem;
+}
+
+div.pay-opt div:hover{
+    background-color: rgb(31, 31, 31, .2);
+}
+
+div.pay-opt img{
+    height: 1.2rem;
+    vertical-align: middle;
+    align-content: center;
+    margin: 0 .3rem;
+}
+
+
+/* form end */
+
+@media screen and (max-width: 800px) {
+    div.fcontrols{
+        display: block;
+        margin: 2rem auto;
+    }
+
+    div.fcontrols div{
+        margin: 0;
+    }
+
+    .form .form-cont .fcontrols .fees{
+        vertical-align: middle;
+        align-content: center;
+        margin: 0 auto;
+        display: inline;
+    }
+
+    .form .form-cont .fcontrols .fees .content{
+        vertical-align: middle;
+        align-items: center;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .reserve .options{
+        display: block;
+    }
+
+    .options #heads.type{
+        display: block;
+        text-align: center;
+    }
+
+    .res-cont{
+        display: block;
+    }
+
+    .res-cont div.left{
+        width: 100%;
+    }
+}
